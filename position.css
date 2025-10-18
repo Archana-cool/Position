@@ -1,0 +1,82 @@
+.box{
+    position: relative;
+    border: 2px solid blue;
+    margin: 80px;
+    height: 500px;
+    width: 600px;
+    display: block;
+    align-content: center;
+}
+.a{
+    position: absolute;
+    border: 1px solid red;
+    top: 0px;
+    left: 0px;
+    width: 70px;
+    height: 70px;
+}
+.b{
+    position: absolute;
+    border: 1px solid red;
+    top: 0px;
+    left: 250px;
+    height: 75px;
+    width: 80px;
+    border-radius: 40px;
+}
+.c{
+    position: absolute;
+    border: 1px solid red;
+    top: 0px;
+    right: 0px;
+    height: 70px;
+    width: 70px;
+}
+.d{
+    position: absolute;
+    border: 1px solid red;
+    bottom: 0px;
+    left: 0px;
+    height: 70px;
+    width: 70px;
+}
+.e{
+    position: absolute;
+    border: 1px solid red;
+    bottom: 0px;
+    left: 250px;
+    height: 75px;
+    width: 80px;
+    border-radius: 40px;
+}
+.f{
+    position: absolute;
+    border: 1px solid red;
+    bottom: 0px;
+    right: 0px;
+    height: 70px;
+    width: 70px;
+}
+.g{
+    position: absolute;
+    border: 1px solid red;
+    left: 0px;
+    top: 220px;
+    height: 75px;
+    width: 80px;
+    border-radius: 40px;
+}
+.h{
+    position: absolute;
+    border: 1px solid red;
+    right: 0px;
+    bottom: 200px;
+    height: 75px;
+    width: 80px;
+    border-radius: 40px;
+}
+.i{
+    position: absolute;
+    color: red;
+    right: 280px;
+}
